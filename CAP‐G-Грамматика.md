@@ -28,4 +28,4 @@ CAP-G Грамматика - проекция традиционных грам�
 
 A p B - [ A p ] [ p B ]
 
-[CAP-G, PARSEQ и ASON]
+[[CAP-G, PARSEQ и ASON]]
