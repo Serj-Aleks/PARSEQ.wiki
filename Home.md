@@ -2,7 +2,7 @@
 
 Актуал в Кирилице , Трансляция в Плане , в CAP-G Грамматике и Лексике "GLOTEON" .
 
-* [[CAP-G-Грамматика]]
+* [CAP-G Грамматика](https://github.com/Serj-Aleks/PARSEQ/wiki/CAP%E2%80%90G-%D0%93%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0)
 * [GLOTEON](https://lexuniversum.tiddlyhost.com)
 
 [[MetaModeling , Codification и ABRAKADABRA]]
