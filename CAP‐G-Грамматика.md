@@ -33,3 +33,5 @@ A p B - [ A p ] [ p B ]
 [[ASON-Extension-and-Constraints]]
 
 [[Distributed-Tiddlywiki-Architecture]]
+
+[[Global-Search-in-Distributed-Tiddlywiki]]
