@@ -35,3 +35,5 @@ A p B - [ A p ] [ p B ]
 [[Distributed-Tiddlywiki-Architecture]]
 
 [[Global-Search-in-Distributed-Tiddlywiki]]
+
+[[Graph-Visualization-in-Tiddlywiki]]
