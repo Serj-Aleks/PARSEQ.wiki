@@ -6,3 +6,5 @@
 * [GLOTEON](https://lexuniversum.tiddlyhost.com)
 
 [[MetaModeling , Codification и ABRAKADABRA]]
+
+[[The concept of personal software from the perspective of an individual intellectual profile, a personal knowledge base]]
