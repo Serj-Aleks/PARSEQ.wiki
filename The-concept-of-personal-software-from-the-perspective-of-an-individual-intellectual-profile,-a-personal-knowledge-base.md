@@ -87,3 +87,5 @@
 [gemini/share/b89cb0584063](https://g.co/gemini/share/b89cb0584063)
 
 [copy](https://docs.google.com/document/d/1MdM4yOGSIkC5Oh4kZTsUOlx6FamEcMEsfjZKDV4qtm0/edit?usp=sharing)
+
+[comment ChatGPT](https://chatgpt.com/share/687bd3ed-9d50-8012-9b03-85ba438b7fb4)
