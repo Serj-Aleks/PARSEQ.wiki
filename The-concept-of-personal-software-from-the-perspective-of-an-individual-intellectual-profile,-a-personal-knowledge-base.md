@@ -85,4 +85,5 @@
 **Вывод**: Использование ASON в качестве базового формата данных превращает всю систему в единое, гомогенное, бесшовно интегрированное целое. Это не просто техническая деталь, а фундаментальный выбор, который делает всю концепцию логичной и реализуемой. Он связывает воедино запрос к данным в стиле Haiku, персистентность Phantom OS, самоописываемость &quot;Голых Объектов&quot; и сетевую природу браузерной ОС.</span></p></b><br class="Apple-interchange-newline">
 
 [gemini/share/b89cb0584063](https://g.co/gemini/share/b89cb0584063)
+
 [copy](https://docs.google.com/document/d/1MdM4yOGSIkC5Oh4kZTsUOlx6FamEcMEsfjZKDV4qtm0/edit?usp=sharing)
