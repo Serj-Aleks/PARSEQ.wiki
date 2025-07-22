@@ -17,7 +17,7 @@
 
 **ASON = JSON**, но со строгим соглашением:
 
-```json
+```
 {
   "type": "concept",
   "schema": {
@@ -89,6 +89,7 @@ CAP-грамматика описывает:
 
 🔹 Концепт
 
+```
 {
   "type": "concept",
   "schema": {
@@ -99,4 +100,26 @@ CAP-грамматика описывает:
   "name": "Force",
   "description": "Physical interaction"
 }
+```
 
+🔹 Отношение (Объект-препозиция)
+
+```
+{
+  "type": "relation",
+  "schema": {
+    "from": "string",
+    "to": "string",
+    "prep": "string"
+  },
+  "from": "Force",
+  "to": "Mass",
+  "prep": "by"
+}
+```
+
+**Принцип простоты**
+
+* Без лишних кавычек и префиксов
+* Всё различие переносится в schema и CAP-валидатор
+* Чистый JSON = чистый ASON
