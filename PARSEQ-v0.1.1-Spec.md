@@ -97,11 +97,11 @@ Haiku OS: минимализм, message-passing.
 
 ## 🚀 Roadmap
 
-1️⃣ tw5plugs + ASON-конвертер
-2️⃣ parseq-core на Go + Ryelang REPL
-3️⃣ CAP-парсер
-4️⃣ Reasoning engine
-5️⃣ Репликация snapshot
+1. tw5plugs + ASON-конвертер
+1. parseq-core на Go + Ryelang REPL
+1. CAP-парсер
+1. Reasoning engine
+1. Репликация snapshot
 
 ## ⚖️ Лицензия
 
