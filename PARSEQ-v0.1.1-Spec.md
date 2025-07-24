@@ -39,7 +39,7 @@
 * links — связи.
 * version и prev — immutable-лог изменений (Unison-подход).
 
-🧩 CAP-грамматика
+## 🧩 CAP-грамматика
 
 CAP = конструктивная атрибутивно-препозициональная структура.
 
@@ -49,30 +49,30 @@ CAP = конструктивная атрибутивно-препозицион
 
 {"cap": "concept: parseq core minimal / modulate by ryelang / expose fact"}
 
-🧠 Reasoning Layer
+## 🧠 Reasoning Layer
 
 * Машина Кузьмина, продукционно-предикативная модель Ларина.
 * Правила и inference.
 
-🔑 Naked Objects
+## 🔑 Naked Objects
 
 * Нет скрытых UI-слоёв.
 * Интерфейс TiddlyWiki проецирует ASON напрямую.
 * Концепция STRVCT: голые узлы и связи.
 
-🌍 Репликация и распределённость
+## 🌍 Репликация и распределённость
 
 * Пользователь — полновластный владелец snapshot.
 * Репликация: передача snapshot или патчей ASON.
 * Без зависимости от централизованных серверов.
 
-🔎 Интеграция с TiddlyHost
+## 🔎 Интеграция с TiddlyHost
 
 * Работает как .html-файл TiddlyWiki.
 * Полнотекстовый поиск по всем тиддлерам.
 * Хранение графа локально.
 
-🧭 Design Philosophy
+## 🧭 Design Philosophy
 
 Haiku OS: минимализм, message-passing.
 
@@ -81,21 +81,21 @@ Haiku OS: минимализм, message-passing.
 * **Urbit**: event sourcing и личная нода.
 * **Naked Objects**: интерфейс — это проекция модели.
 
-🔗 P2P и Zero-trust
+## 🔗 P2P и Zero-trust
 
 * Репликация может работать по P2P-принципу (libp2p, syncthing).
 * Возможность CRDT или патчей без сервера.
 * Каждая нода PARSEQ = self-hosted «планета».
 * Адресация inspired by Urbit stars/planets, но без собственного runtime.
 
-🤖 Интеграция с AI (ChatGPT)
+## 🤖 Интеграция с AI (ChatGPT)
 
 * PARSEQ не встраивает ИИ.
 * ChatGPT — внешний интерпретатор, reasoning-помощник.
 * Интеракция: экспорт ASON/ CAP → анализ ИИ → возврат патчей или текста.
 * Полный контроль остаётся у пользователя.
 
-🚀 Roadmap
+## 🚀 Roadmap
 
 1️⃣ tw5plugs + ASON-конвертер
 2️⃣ parseq-core на Go + Ryelang REPL
@@ -103,11 +103,11 @@ Haiku OS: минимализм, message-passing.
 4️⃣ Reasoning engine
 5️⃣ Репликация snapshot
 
-⚖️ Лицензия
+## ⚖️ Лицензия
 
 MIT License © 2025 PARSEQ Project
 
-📌 Контакты
+## 📌 Контакты
 
 * PARSEQ — проект для одного владельца.
 * Все ключевые решения остаются за пользователем.
