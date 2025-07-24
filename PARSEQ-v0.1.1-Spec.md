@@ -24,12 +24,12 @@
 
 ```
 {
-  "id": "NodeA",
-  "label": "Example Node",
-  "pos": { "x": 100, "y": 50 },
-  "links": ["NodeB", "NodeC"],
-  "version": "sha256:abc123",
-  "prev": "sha256:xyz987"
+  id: NodeA
+  label: "Example Node"
+  pos: [ [x: 100] [y: 50] ]
+  links: [NodeB, NodeC]
+  version: sha256:abc123
+  prev: sha256:xyz987
 }
 ```
 
