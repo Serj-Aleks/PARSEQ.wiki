@@ -385,6 +385,7 @@ Urbit SSI | Lisp Machines | Unison
 <hr data-start="3853" data-end="3856">
 <h2 data-start="3858" data-end="3894">Возможный стек реализации</h2>
 <div class="_tableContainer_80l1q_1"><div tabindex="-1" class="_tableWrapper_80l1q_14 group flex w-fit flex-col-reverse">
+
 Компонент | Технология
 -- | --
 Мини ядро | На C / Rust / Go
