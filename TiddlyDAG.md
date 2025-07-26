@@ -25,3 +25,7 @@
 [TiddlyDAG - Grok](https://grok.com/share/bGVnYWN5_2b1c3548-0031-47ac-b822-c7f419e6af0e)
 
 [TiddlyDAG - DeepSeek](https://chat.deepseek.com/a/chat/s/8695ed50-b6e6-4132-a41c-2aed3a30eb1b)
+
+[TiddlyDAG - Claude](https://claude.ai/public/artifacts/d9939c5a-6129-414d-918b-7e9014bf19cb)
+
+[TiddlyDAG - Mistral](https://chat.mistral.ai/chat/28abf21a-d7e7-47a3-80af-3d52be9713a1)
