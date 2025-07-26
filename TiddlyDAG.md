@@ -21,3 +21,5 @@
 [План по созданию плагина TW для DAG - Gemini](https://g.co/gemini/share/ce89ddab693a)
 
 [План по созданию плагина TW для DAG - Copilot](https://copilot.microsoft.com/shares/8UzrSMVn8D17HyPpZtMm2)
+
+[TiddlyDAG - Grok](https://grok.com/share/bGVnYWN5_2b1c3548-0031-47ac-b822-c7f419e6af0e)
