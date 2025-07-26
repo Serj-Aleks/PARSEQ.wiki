@@ -23,3 +23,5 @@
 [План по созданию плагина TW для DAG - Copilot](https://copilot.microsoft.com/shares/8UzrSMVn8D17HyPpZtMm2)
 
 [TiddlyDAG - Grok](https://grok.com/share/bGVnYWN5_2b1c3548-0031-47ac-b822-c7f419e6af0e)
+
+[TiddlyDAG - DeepSeek](https://chat.deepseek.com/a/chat/s/8695ed50-b6e6-4132-a41c-2aed3a30eb1b)
